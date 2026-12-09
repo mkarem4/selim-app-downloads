@@ -5,7 +5,7 @@ Public download home for **Saleem**, an offline-first interactive learning app f
 The app source code is private. This repository only hosts the APK builds, so the download button on my portfolio works without a GitHub account.
 
 - **Portfolio page:** https://mohamedkarem.onrender.com/ar/selim-app
-- **Latest release:** https://github.com/mkarem4/selim-app-downloads/releases/tag/v0.1.0
+- **Latest release:** https://github.com/mkarem4/selim-app-downloads/releases/tag/v0.1.1
 
 ## Install
 
