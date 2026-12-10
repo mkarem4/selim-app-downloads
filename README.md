@@ -1,11 +1,11 @@
-# Saleem (سليم) — Android downloads
+# سمسم — Android downloads
 
-Public download home for **Saleem**, an offline-first interactive learning app for young children (Arabic and English).
+Public download home for **سمسم**, an offline-first interactive learning app for young children (Arabic and English).
 
 The app source code is private. This repository only hosts the APK builds, so the download button on my portfolio works without a GitHub account.
 
 - **Portfolio page:** https://mohamedkarem.onrender.com/ar/selim-app
-- **Latest release:** https://github.com/mkarem4/selim-app-downloads/releases/tag/v0.1.1
+- **Latest release:** https://github.com/mkarem4/selim-app-downloads/releases/tag/v0.1.4
 
 ## Install
 
